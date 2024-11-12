@@ -1,3 +1,5 @@
 Welcome to the SEC-300 - Database Security Wiki
 
 ## Week 1
+
+[[ Database Setup ]]
