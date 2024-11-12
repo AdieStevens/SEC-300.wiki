@@ -1,3 +1,3 @@
-Welcome to the SEC-300 - Topics in Cyber Security wiki!
+Welcome to the SEC-300 - Database Security Wiki
 
 ## Week 1
