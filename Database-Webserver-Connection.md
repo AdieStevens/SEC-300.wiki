@@ -17,4 +17,18 @@ Allow connection from port to VM:
 
 ## Install Python Flask
 
-To host my Python Flask Application I used a new Kali VM.
+This flask we used our "kali-webserver" to host
+
+Update and make sure you install python3 
+
+![image](https://github.com/user-attachments/assets/bc927db1-43fb-4916-9822-9453555a9af0)
+
+Install pip for installing python addons
+
+![image](https://github.com/user-attachments/assets/7cefe06a-9b4d-47d4-9cc9-051b4fe5e949)
+
+Install Virtual Environment for python (Flask needs it)
+
+![image](https://github.com/user-attachments/assets/f1b567a2-3c9a-4c18-ba1f-3d929a41d999)
+
+
