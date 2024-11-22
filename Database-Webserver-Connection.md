@@ -87,6 +87,7 @@ Finally we can create a short bash script that starts this flask application:
 
 Then we can access this database via browser through the IP addresses that it is running on: 
 
-![image](https://github.com/user-attachments/assets/8342af41-940a-491a-afb2-5447fa0cff87)
+![image](https://github.com/user-attachments/assets/6d1cd917-aee8-4548-a0a8-e18b58cbc489)
+
 
 
