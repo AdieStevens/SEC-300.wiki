@@ -11,3 +11,8 @@ Welcome to the SEC-300 - Database Security Wiki
 [[ Database Webserver Connection ]]
 
 [[ Filter from Application ]]
+
+## Week 3
+
+[[ Script Access to MySQL Logs ]]
+[[ Emailing Failed Logins ]]
