@@ -71,7 +71,7 @@ When you run it, you should see an email like this:
 
 ![{5EBB6946-1BE4-4F43-8BA1-D86C1D946259}](https://github.com/user-attachments/assets/ab2c34c2-2637-4dc8-ae89-4cbff44c7f9f)
 
-**Scheduling with cron**
+## Scheduling with cron
 
 To list scheduled tasks: 
 
