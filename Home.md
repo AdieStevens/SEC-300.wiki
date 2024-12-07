@@ -15,4 +15,5 @@ Welcome to the SEC-300 - Database Security Wiki
 ## Week 3
 
 [[ Script Access to MySQL Logs ]]
+
 [[ Emailing Failed Logins ]]
